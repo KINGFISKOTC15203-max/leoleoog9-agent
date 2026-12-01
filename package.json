@@ -21,7 +21,7 @@
     "@vercel/connect": "0.4.2",
     "ai": "7.0.112",
     "eve": "0.66.0",
-    "zod": "4.4.3",
+    "zod": "4.6.6",
     "@radix-ui/react-use-controllable-state": "1.2.2",
     "@shikijs/core": "3.23.0",
     "@shikijs/engine-javascript": "3.23.0",
